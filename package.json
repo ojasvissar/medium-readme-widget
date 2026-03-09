@@ -1,0 +1,8 @@
+{
+  "name": "medium-card",
+  "version": "1.0.0",
+  "description": "Dynamic Medium blog post card for GitHub README",
+  "engines": {
+    "node": "18.x"
+  }
+}
