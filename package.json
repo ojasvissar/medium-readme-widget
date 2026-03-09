@@ -3,6 +3,6 @@
   "version": "1.0.0",
   "description": "Dynamic Medium blog post card for GitHub README",
   "engines": {
-    "node": "23.x"
+    "node": "24.x"
   }
 }
